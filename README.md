@@ -2,13 +2,13 @@
 
 ### Education
 
-- Department of Software Engineering, Sejong Univ (2020 ~ )
+- Department of Software Engineering, Sejong Univ (2020.03 ~ )
 
 ### Career
 
-- Software Maestro 17th (2026.04 ~ )
+- Software Maestro 17th (2026.04 ~ 2026.11)
 - AI Engineer @ Taxcanvas (2025.09 ~ 2026.02)
-- Platform Development Team Intern @ EchoInternational (2025.03 ~ 2025.06)
+- Software Engineer Intern @ EchoInternational (2025.03 ~ 2025.06)
 - En# 24th (2024.03 ~ )
 
 ### Languages
