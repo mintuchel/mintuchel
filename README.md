@@ -1,15 +1,13 @@
-## Somewhere between Backend & AI
-
 ### Education
 
-- Department of Software Engineering, Sejong Univ (2020.03 ~ )
-- Software Maestro 17th (2026.04 ~ 2026.11)
+- 세종대학교 소프트웨어학과 (2020.03 ~ )
+- 소프트웨어 마에스트로 17기 연수생 (2026.04 ~ 2026.11)
 
 ### Career
 
-- AI & Backend Engineer @ Taxcanvas (2025.09 ~ 2026.02)
-- Software Engineer Intern @ EchoInternational (2025.03 ~ 2025.06)
-- En# 24th (2024.03 ~ )
+- AI & Backend Engineer @ [taxcanvas](https://www.taxcanvas.kr/core/search) (2025.09 ~ 2026.02)
+- Software Engineer Intern @ [echoit](https://www.echoit.co.kr/) (2025.03 ~ 2025.06)
+- En# 24기 (2024.03 ~ )
 
 ### Languages
 
